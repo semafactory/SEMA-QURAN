@@ -1,1 +1,1 @@
-{"name":"Quran Reader","short_name":"Quran","start_url":"./","scope":"./","display":"standalone","background_color":"#f2f6fa","theme_color":"#00518c","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"}]}
+{"name":"Quran Reader","short_name":"Quran","start_url":"./","scope":"./","display":"standalone","background_color":"#f2f6fa","theme_color":"#00518c","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
