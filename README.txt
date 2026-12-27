@@ -1,4 +1,4 @@
-QURAN READER — PWA-READY PACKAGE
+QURAN READER — DEVELOPED BY SEMA 
 
 WHAT THIS IS
 This is an installable Progressive Web App (PWA), not a native Windows .exe or Android .apk.
